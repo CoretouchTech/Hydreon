@@ -6,13 +6,13 @@ import {
   Radio,
   Sliders,
   Layers,
-  HelpCircle,
   Lock,
   ShieldCheck,
   Activity,
   Compass,
   CalendarCheck,
-  Mail
+  Mail,
+  BookOpen
 } from 'lucide-react';
 import { AdminUser } from './AdminLogin';
 
@@ -61,10 +61,10 @@ export const Navbar: React.FC<NavbarProps> = ({
           </button>
           <button
             onClick={onOpenTutorial}
-            className="flex items-center gap-1 text-cyan-800 hover:text-slate-950 transition-colors font-medium cursor-pointer"
+            className="flex items-center gap-1 text-cyan-800 hover:text-slate-950 transition-colors font-semibold cursor-pointer"
           >
-            <HelpCircle className="w-3.5 h-3.5 text-cyan-700" />
-            <span>Platform Architecture</span>
+            <BookOpen className="w-3.5 h-3.5 text-cyan-700" />
+            <span>User Guidance</span>
           </button>
         </div>
       </div>
