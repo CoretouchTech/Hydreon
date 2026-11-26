@@ -158,7 +158,7 @@ export const AdminConsole: React.FC<AdminConsoleProps> = ({ adminUser, onLogout 
           <div className="space-y-3 text-xs">
             <div>
               <label className="block text-slate-700 font-semibold mb-1">
-                Manning’s Roughness Coefficient ($n$) — Main Brahmaputra River Channel
+                Manning’s Roughness Coefficient (n) — Primary River Channel
               </label>
               <input
                 type="number"

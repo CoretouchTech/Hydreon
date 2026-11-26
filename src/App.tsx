@@ -91,7 +91,7 @@ export const App: React.FC = () => {
                   </span>
                 </>
               ) : selectedRole === 'SEOC' ? (
-                'State & Basin Command • Sample Region: Brahmaputra Basin'
+                'State & Basin Command • Pan-India Engine (Sample Dataset: Brahmaputra)'
               ) : selectedRole === 'DEOC' ? (
                 'District & Municipal Operations • Relief, Evacuation & Urban Exposure'
               ) : (

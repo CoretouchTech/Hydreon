@@ -48,7 +48,7 @@ export const ExecutiveCommand: React.FC<ExecutiveCommandProps> = ({
             </span>
           </div>
           <span className="text-[11px] text-slate-500 font-mono">
-            Telemetry Synced: Today 16:50 IST • Sample Workspace: Brahmaputra Basin
+            Telemetry Synced: Today 16:50 IST • Pan-India Engine (Active Sample: Brahmaputra)
           </span>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
