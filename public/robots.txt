@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhumi-binimoy.pages.dev/sitemap.xml
